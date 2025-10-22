@@ -1,0 +1,5 @@
+{
+  "name": "Randhawa Converter",
+  "description": "A secure, responsive web app that converts images into structured Excel data. It specializes in extracting tabular data from images like scanned documents and receipts with high accuracy using AI.",
+  "requestFramePermissions": []
+}
